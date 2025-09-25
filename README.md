@@ -26,17 +26,14 @@ Dữ liệu được lưu trữ trong **LocalStorage**, vì vậy khi bạn tắ
 
 ## 📦 Cài đặt và chạy
 Clone project:
-
 git clone https://github.com/hiang0910/ToDo.git
+---
 cd ToDo
 Cài đặt dependencies:
-
-
 npm install
+---
 Chạy ứng dụng:
-
-bash
-Sao chép mã
 npm start
+---
 Ứng dụng sẽ chạy tại:
 http://localhost:5173/
