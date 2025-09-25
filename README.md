@@ -1,16 +1,42 @@
-# React + Vite
+# 📝 ToDo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Ứng dụng ToDo đơn giản được xây dựng bằng **React**, **Redux Toolkit**, và **Bootstrap**.  
+Ứng dụng cho phép bạn thêm, đánh dấu hoàn thành và xóa các task.  
+Dữ liệu được lưu trữ trong **LocalStorage**, vì vậy khi bạn tắt trình duyệt và mở lại, dữ liệu vẫn được giữ nguyên.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tính năng
+- ➕ Thêm công việc mới
+- ✅ Đánh dấu hoàn thành công việc
+- ❌ Xóa công việc
+- 💾 Lưu trữ dữ liệu trên LocalStorage
+- 📊 Đếm số công việc còn lại
+- Giao diện đẹp, responsive (Bootstrap)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Công nghệ sử dụng
+- [React](https://reactjs.org/)
+- [Redux Toolkit](https://redux-toolkit.js.org/)
+- [Bootstrap 5](https://getbootstrap.com/)
+- LocalStorage (trình duyệt)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📦 Cài đặt và chạy
+Clone project:
+
+git clone https://github.com/hiang0910/ToDo.git
+cd ToDo
+Cài đặt dependencies:
+
+
+npm install
+Chạy ứng dụng:
+
+bash
+Sao chép mã
+npm start
+Ứng dụng sẽ chạy tại:
+http://localhost:5173/
